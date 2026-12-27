@@ -103,6 +103,8 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .grille { display: grid; gap: 2rem 1.5rem; margin-top: 2.5rem; }
 figcaption { margin-top: .75rem; color: var(--brume); font-size: 1rem; line-height: 1.5; }
 figcaption h3 { margin-bottom: .15rem; }
+.salles figure:last-child { grid-column: 1 / -1; }
+.paire { display: grid; gap: 1rem; }
 
 .chambres, .piscine { background: var(--blanc); }
 
@@ -174,7 +176,8 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 @media (min-width: 40rem) {
   .grille, .trio { grid-template-columns: 1fr 1fr; }
   .colonnes { grid-template-columns: 1fr 1fr; }
-  .vues { grid-template-columns: repeat(3, 1fr); }
+  .vues, .salles { grid-template-columns: repeat(3, 1fr); }
+  .paire { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 }
 @media (min-width: 60rem) {
   .duo { grid-template-columns: 5fr 7fr; }
@@ -337,7 +340,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <p>La red, el balón y las raquetas les esperan. Para los niños: bolas de plástico, una diana y pelotas de velcro.</p>
         </div>
         <div>
-          <button class="photo" type="button"><img src="images/salon-jardin.jpg" srcset="images/salon-jardin-800.jpg 800w, images/salon-jardin.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="811" loading="lazy" alt="Sillones de jardín bajo los robles"></button>
+          <button class="photo" type="button"><img src="images/salon-chenes.jpg" srcset="images/salon-chenes-800.jpg 800w, images/salon-chenes.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="874" style="object-position: 15% 50%" loading="lazy" alt="Sofá y sillones de jardín bajo los robles"></button>
           <h3>Los sillones bajo los robles</h3>
           <p>Asientos a la sombra para quienes prefieren mirar.</p>
         </div>
@@ -349,25 +352,28 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     <div class="large">
       <h2>Comedor, cocina y terraza</h2>
       <p class="chapo">Un interior provenzal, con vigas, baldosas de barro y una gran chimenea, abierto a la terraza.</p>
-      <div class="grille">
+      <div class="grille salles">
         <figure class="pleine">
           <button class="photo" type="button"><img src="images/salon-cheminee.jpg" srcset="images/salon-cheminee-800.jpg 800w, images/salon-cheminee.jpg 1800w" sizes="(min-width: 75rem) 70rem, 90vw" width="1800" height="811" loading="lazy" alt="Salón con sofá, sillones, baldosas de barro y una gran chimenea de piedra"></button>
           <figcaption><h3>El salón</h3>Sofá, sillones, televisión y una gran chimenea de piedra.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/sejour-table.jpg" srcset="images/sejour-table-800.jpg 800w, images/sejour-table.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Comedor con la mesa grande puesta, junto a la puerta de la terraza"></button>
+          <button class="photo" type="button"><img src="images/sejour-table.jpg" srcset="images/sejour-table-800.jpg 800w, images/sejour-table.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Comedor con la mesa grande puesta, junto a la puerta de la terraza"></button>
           <figcaption><h3>El comedor</h3>Una mesa grande junto a la ventana.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/cuisine-claire.jpg" srcset="images/cuisine-claire-800.jpg 800w, images/cuisine-claire.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Cocina de madera y azulejos"></button>
+          <button class="photo" type="button"><img src="images/cuisine-claire.jpg" srcset="images/cuisine-claire-800.jpg 800w, images/cuisine-claire.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Cocina de madera y azulejos"></button>
           <figcaption><h3>La cocina</h3>Placa de gas, horno, microondas, lavavajillas, cafetera, hervidor y tostadora.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Desayuno servido en la terraza, bajo el toldo"></button>
+          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Desayuno servido en la terraza, bajo el toldo"></button>
           <figcaption><h3>La terraza</h3>Para desayunar bajo el toldo, frente al jardín.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/table-chenes.jpg" srcset="images/table-chenes-800.jpg 800w, images/table-chenes.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Mesa grande con sombrilla bajo el roble, delante de la casa"></button>
+          <div class="paire">
+            <button class="photo" type="button"><img src="images/table-chenes.jpg" srcset="images/table-chenes-800.jpg 800w, images/table-chenes.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Mesa grande con sombrilla bajo el roble, delante de la casa"></button>
+            <button class="photo" type="button"><img src="images/table-dressee.jpg" srcset="images/table-dressee-800.jpg 800w, images/table-dressee.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1013" loading="lazy" alt="Mesa puesta para un grupo grande, con sombrilla, bajo el roble"></button>
+          </div>
           <figcaption><h3>La mesa bajo el roble</h3>Espacio y sombra para comer todos juntos.</figcaption>
         </figure>
       </div>
@@ -392,18 +398,14 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <figcaption><h3>El dormitorio de dos camas</h3>Dos camas individuales (90 × 190 cm).</figcaption>
         </figure>
       </div>
-      <div class="grille pieces">
+      <div class="grille">
         <figure>
-          <button class="photo" type="button"><img src="images/chambre-jardin.jpg" srcset="images/chambre-jardin-800.jpg 800w, images/chambre-jardin.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1019" loading="lazy" alt="Dormitorio blanco con cama doble y mosquitera, en el anexo del jardín"></button>
+          <button class="photo" type="button"><img src="images/chambre-jardin.jpg" srcset="images/chambre-jardin-800.jpg 800w, images/chambre-jardin.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1019" loading="lazy" alt="Dormitorio blanco con cama doble y mosquitera, en el anexo del jardín"></button>
           <figcaption><h3>El dormitorio del jardín</h3>Una cama doble (140 × 190 cm) con mosquitera y un lavabo.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/salle-de-bain-douche.jpg" srcset="images/salle-de-bain-douche-800.jpg 800w, images/salle-de-bain-douche.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1447" loading="lazy" alt="Baño amarillo con ducha a ras de suelo"></button>
+          <button class="photo" type="button"><img src="images/salle-de-bain-douche.jpg" srcset="images/salle-de-bain-douche-800.jpg 800w, images/salle-de-bain-douche.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1447" loading="lazy" alt="Baño amarillo con ducha a ras de suelo"></button>
           <figcaption><h3>El cuarto de baño</h3>Ducha a ras de suelo e inodoro suspendido.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/douche.jpg" srcset="images/douche-800.jpg 800w, images/douche.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Lavabo y cabina de ducha"></button>
-          <figcaption><h3>La segunda ducha</h3>Independiente, con lavabo.</figcaption>
         </figure>
       </div>
     </div>
