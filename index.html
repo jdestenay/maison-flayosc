@@ -75,10 +75,11 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .ouverture { position: relative; min-height: min(92vh, 52rem); display: flex; align-items: flex-end; background: var(--terre-fonce); color: var(--blanc); }
 .ouverture > img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 50% 60%; }
 @media (max-width: 40rem) { .ouverture > img { object-position: 61% 60%; } }
-.ouverture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(38,16,10,.9) 0%, rgba(38,16,10,.6) 38%, rgba(38,16,10,0) 72%); }
 .ouverture .large { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(2.25rem, 5vw, 4rem); }
 .ouverture h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.4vw, 4.75rem); }
 .ouverture p { max-width: 35rem; margin: 1.1rem 0 1.75rem; font-size: 1.15rem; line-height: 1.5; }
+.ouverture h1, .ouverture p { text-shadow: 0 0 2px rgba(38,16,10,.9), 0 1px 4px rgba(38,16,10,.9), 0 0 10px rgba(38,16,10,.8), 0 0 22px rgba(38,16,10,.7); }
+.ouverture p { font-weight: 600; }
 .langues { position: absolute; z-index: 2; top: 1rem; right: var(--marge); font-size: .95rem; font-weight: 600; }
 .langues summary { display: flex; align-items: center; justify-content: center; gap: .4rem; min-width: 3.75rem; min-height: 2.75rem; margin-left: auto; width: fit-content; border-radius: .5rem; background: rgba(67,28,18,.6); cursor: pointer; list-style: none; }
 .langues summary::-webkit-details-marker { display: none; }
