@@ -132,6 +132,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--terre-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -205,16 +213,29 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   "addressRegion": "Var",
   "addressCountry": "FR"
  },
+ "starRating": { "@type": "Rating", "ratingValue": 3 },
  "checkinTime": "15:00",
  "checkoutTime": "12:00",
  "containsPlace": {
   "@type": "Accommodation",
   "additionalType": "EntirePlace",
   "numberOfBedrooms": 4,
+  "numberOfBathroomsTotal": 2,
   "occupancy": {
    "@type": "QuantitativeValue",
    "maxValue": 9
-  }
+  },
+  "amenityFeature": [
+   { "@type": "LocationFeatureSpecification", "name": "Privézwembad van 9 × 4 m, met alarm", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Omheinde tuin van 4.000 m²", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Jeu-de-boulesbaan", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Open haard", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Wifi via glasvezel", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Gratis parkeren", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Barbecue", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Wasmachine", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Vaatwasser", "value": true }
+  ]
  }
 }
 </script>
@@ -429,6 +450,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>Let op</h3>
           <ul><li>Honden zijn niet toegestaan in het huis</li><li>Feesten zijn niet toegestaan</li><li>Barbecueën verboden bij wind en bij hoog of zeer hoog brandgevaar in de Var</li><li>Zwembad open in het seizoen</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Veelgestelde vragen</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>Waar ligt het huis?</h3></summary>
+          <p>In Flayosc, in de Var in de Provence, op 1,5 km van het dorp. Met de auto is het 45 minuten naar zee en 1 uur naar het meer van Sainte-Croix in de Verdon.</p>
+        </details>
+        <details>
+          <summary><h3>Voor hoeveel personen is er plaats?</h3></summary>
+          <p>Voor maximaal 9 personen, in 4 slaapkamers: drie in het huis en één in een klein bijgebouw achter in de tuin. Er zijn 2 douches en 2 wc's.</p>
+        </details>
+        <details>
+          <summary><h3>Is het zwembad privé?</h3></summary>
+          <p>Ja, het zwembad van 9 × 4 m is alleen voor de gasten van het huis en ligt uit het zicht. Het heeft een alarm en treden. Het zwembad is open in het seizoen.</p>
+        </details>
+        <details>
+          <summary><h3>Is het huis geschikt voor kinderen?</h3></summary>
+          <p>Ja. De tuin van 4.000 m² is volledig omheind, het huis is gelijkvloers en er zijn buitenspellen en gezelschapsspellen. Het zwembad heeft een alarm, maar kinderen blijven onder toezicht van de ouders.</p>
+        </details>
+        <details>
+          <summary><h3>Zijn beddengoed en handdoeken inbegrepen?</h3></summary>
+          <p>Ja. Bij aankomst zijn de bedden opgemaakt en liggen er handdoeken klaar.</p>
+        </details>
+        <details>
+          <summary><h3>Zijn honden toegestaan?</h3></summary>
+          <p>Honden zijn niet toegestaan in het huis.</p>
+        </details>
+        <details>
+          <summary><h3>Hoe kan ik boeken en waar vind ik de prijzen?</h3></summary>
+          <p>Het huis wordt per week verhuurd. De prijzen, die van de data afhangen, en de beschikbaarheid staan op Airbnb, waar ook wordt geboekt.</p>
+        </details>
       </div>
     </div>
   </section>

@@ -132,6 +132,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--terre-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -205,16 +213,29 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   "addressRegion": "Var",
   "addressCountry": "FR"
  },
+ "starRating": { "@type": "Rating", "ratingValue": 3 },
  "checkinTime": "15:00",
  "checkoutTime": "12:00",
  "containsPlace": {
   "@type": "Accommodation",
   "additionalType": "EntirePlace",
   "numberOfBedrooms": 4,
+  "numberOfBathroomsTotal": 2,
   "occupancy": {
    "@type": "QuantitativeValue",
    "maxValue": 9
-  }
+  },
+  "amenityFeature": [
+   { "@type": "LocationFeatureSpecification", "name": "Piscina privada de 9 × 4 m, con alarma", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Parque vallado de 4000 m²", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Pista de petanca", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Chimenea", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Wifi por fibra óptica", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Aparcamiento gratuito", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Barbacoa", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Lavadora", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Lavavajillas", "value": true }
+  ]
  }
 }
 </script>
@@ -429,6 +450,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>A tener en cuenta</h3>
           <ul><li>No se admiten perros en la casa</li><li>No se permiten fiestas</li><li>Barbacoa prohibida si hay viento o cuando el riesgo de incendio en el Var es alto o muy alto</li><li>Piscina abierta en temporada</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Preguntas frecuentes</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>¿Dónde está la casa?</h3></summary>
+          <p>En Flayosc, en el Var, en la Provenza, a 1,5 km del pueblo. En coche, el mar está a 45 minutos y el lago de Sainte-Croix, en el Verdon, a 1 hora.</p>
+        </details>
+        <details>
+          <summary><h3>¿Cuántas personas pueden alojarse?</h3></summary>
+          <p>Hasta 9 personas, en 4 dormitorios: tres en la casa y uno en un pequeño anexo al fondo del jardín. Hay 2 duchas y 2 aseos.</p>
+        </details>
+        <details>
+          <summary><h3>¿La piscina es privada?</h3></summary>
+          <p>Sí, la piscina de 9 × 4 m es solo para los huéspedes de la casa y no se ve desde fuera. Tiene alarma y escalones. La piscina está abierta en temporada.</p>
+        </details>
+        <details>
+          <summary><h3>¿La casa es adecuada para niños?</h3></summary>
+          <p>Sí. El parque de 4000 m² está totalmente vallado, la casa es de una sola planta y hay juegos de exterior y de mesa. La piscina tiene alarma, pero los niños deben estar bajo la vigilancia de sus padres.</p>
+        </details>
+        <details>
+          <summary><h3>¿Se incluyen las sábanas y las toallas?</h3></summary>
+          <p>Sí. Las camas están hechas a su llegada y las toallas están incluidas.</p>
+        </details>
+        <details>
+          <summary><h3>¿Se admiten perros?</h3></summary>
+          <p>No se admiten perros en la casa.</p>
+        </details>
+        <details>
+          <summary><h3>¿Cómo se reserva y dónde se ven los precios?</h3></summary>
+          <p>La casa se alquila por semanas. Los precios, que dependen de las fechas, y la disponibilidad están en Airbnb, donde se hace la reserva.</p>
+        </details>
       </div>
     </div>
   </section>

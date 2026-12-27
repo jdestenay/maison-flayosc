@@ -132,6 +132,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--terre-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -205,16 +213,29 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   "addressRegion": "Var",
   "addressCountry": "FR"
  },
+ "starRating": { "@type": "Rating", "ratingValue": 3 },
  "checkinTime": "15:00",
  "checkoutTime": "12:00",
  "containsPlace": {
   "@type": "Accommodation",
   "additionalType": "EntirePlace",
   "numberOfBedrooms": 4,
+  "numberOfBathroomsTotal": 2,
   "occupancy": {
    "@type": "QuantitativeValue",
    "maxValue": 9
-  }
+  },
+  "amenityFeature": [
+   { "@type": "LocationFeatureSpecification", "name": "Privater Pool, 9 × 4 m, mit Alarm", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Eingezäunter Park, 4.000 m²", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Boulebahn", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Kamin", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "WLAN über Glasfaser", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Kostenlose Parkplätze", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Grill", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Waschmaschine", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Geschirrspüler", "value": true }
+  ]
  }
 }
 </script>
@@ -429,6 +450,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>Bitte beachten</h3>
           <ul><li>Hunde sind im Haus nicht erlaubt</li><li>Partys sind nicht erlaubt</li><li>Grillen verboten bei Wind sowie bei hoher oder sehr hoher Brandgefahr im Var</li><li>Pool in der Saison geöffnet</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Häufige Fragen</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>Wo liegt das Haus?</h3></summary>
+          <p>In Flayosc im Var, in der Provence, 1,5 km vom Dorf entfernt. Mit dem Auto sind es 45 Minuten bis zum Meer und 1 Stunde bis zum See von Sainte-Croix im Verdon.</p>
+        </details>
+        <details>
+          <summary><h3>Für wie viele Personen ist Platz?</h3></summary>
+          <p>Für bis zu 9 Personen in 4 Schlafzimmern: drei im Haus und eines in einem kleinen Nebengebäude am Ende des Gartens. Es gibt 2 Duschen und 2 WCs.</p>
+        </details>
+        <details>
+          <summary><h3>Ist der Pool privat?</h3></summary>
+          <p>Ja, der 9 × 4 m große Pool ist nur für die Gäste des Hauses und nicht einsehbar. Er hat einen Alarm und Stufen. Der Pool ist in der Saison geöffnet.</p>
+        </details>
+        <details>
+          <summary><h3>Ist das Haus für Kinder geeignet?</h3></summary>
+          <p>Ja. Der 4.000 m² große Park ist vollständig eingezäunt, das Haus ist ebenerdig, und es gibt Spiele für draußen und Gesellschaftsspiele. Der Pool hat einen Alarm, Kinder müssen aber von ihren Eltern beaufsichtigt werden.</p>
+        </details>
+        <details>
+          <summary><h3>Sind Bettwäsche und Handtücher inklusive?</h3></summary>
+          <p>Ja. Bei Ihrer Ankunft sind die Betten bezogen, und Handtücher werden gestellt.</p>
+        </details>
+        <details>
+          <summary><h3>Sind Hunde erlaubt?</h3></summary>
+          <p>Hunde sind im Haus nicht erlaubt.</p>
+        </details>
+        <details>
+          <summary><h3>Wie kann ich buchen, und wo finde ich die Preise?</h3></summary>
+          <p>Das Haus wird wochenweise vermietet. Die Preise, die vom Reisezeitraum abhängen, und die Verfügbarkeit finden Sie auf Airbnb, wo auch gebucht wird.</p>
+        </details>
       </div>
     </div>
   </section>

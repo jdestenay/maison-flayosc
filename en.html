@@ -132,6 +132,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--terre-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -205,16 +213,29 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   "addressRegion": "Var",
   "addressCountry": "FR"
  },
+ "starRating": { "@type": "Rating", "ratingValue": 3 },
  "checkinTime": "15:00",
  "checkoutTime": "12:00",
  "containsPlace": {
   "@type": "Accommodation",
   "additionalType": "EntirePlace",
   "numberOfBedrooms": 4,
+  "numberOfBathroomsTotal": 2,
   "occupancy": {
    "@type": "QuantitativeValue",
    "maxValue": 9
-  }
+  },
+  "amenityFeature": [
+   { "@type": "LocationFeatureSpecification", "name": "Private 9 × 4 m pool with alarm", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "4,000 m² enclosed grounds", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Pétanque court", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Fireplace", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Fibre Wi-Fi", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Free parking", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Barbecue", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Washing machine", "value": true },
+   { "@type": "LocationFeatureSpecification", "name": "Dishwasher", "value": true }
+  ]
  }
 }
 </script>
@@ -429,6 +450,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>Please note</h3>
           <ul><li>Dogs are not allowed in the house</li><li>No parties</li><li>No barbecues when it is windy, or when the fire risk in the Var is high or very high</li><li>Pool open in season</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Frequently asked questions</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>Where is the house?</h3></summary>
+          <p>In Flayosc, in the Var department of Provence, 1.5 km from the village. By car, the sea is 45 minutes away and Lake Sainte-Croix, in the Verdon, 1 hour.</p>
+        </details>
+        <details>
+          <summary><h3>How many people does it sleep?</h3></summary>
+          <p>Up to 9 people, in 4 bedrooms: three in the house and one in a small annexe at the end of the garden. There are 2 showers and 2 toilets.</p>
+        </details>
+        <details>
+          <summary><h3>Is the pool private?</h3></summary>
+          <p>Yes, the 9 × 4 m pool is only for guests of the house and is not overlooked. It has an alarm and steps. The pool is open in season.</p>
+        </details>
+        <details>
+          <summary><h3>Is the house suitable for children?</h3></summary>
+          <p>Yes. The 4,000 m² grounds are fully enclosed, the house is all on one level, and there are outdoor games and board games. The pool has an alarm, but children must be supervised by their parents.</p>
+        </details>
+        <details>
+          <summary><h3>Are bed linen and towels provided?</h3></summary>
+          <p>Yes. Beds are made up for your arrival and towels are provided.</p>
+        </details>
+        <details>
+          <summary><h3>Are dogs allowed?</h3></summary>
+          <p>Dogs are not allowed in the house.</p>
+        </details>
+        <details>
+          <summary><h3>How do I book, and where can I see prices?</h3></summary>
+          <p>The house is rented by the week. Prices, which depend on the dates, and availability are on Airbnb, where bookings are made.</p>
+        </details>
       </div>
     </div>
   </section>
