@@ -74,6 +74,7 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 /* Ouverture */
 .ouverture { position: relative; min-height: min(92vh, 52rem); display: flex; align-items: flex-end; background: var(--terre-fonce); color: var(--blanc); }
 .ouverture > img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 50% 60%; }
+@media (max-width: 40rem) { .ouverture > img { object-position: 61% 60%; } }
 .ouverture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(38,16,10,.9) 0%, rgba(38,16,10,.6) 38%, rgba(38,16,10,0) 72%); }
 .ouverture .large { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(2.25rem, 5vw, 4rem); }
 .ouverture h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.4vw, 4.75rem); }
@@ -250,7 +251,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     <a href="es.html" lang="es" hreflang="es">Español</a>
     </nav>
   </details>
-  <img src="images/piscine.jpg" srcset="images/piscine-800.jpg 800w, images/piscine.jpg 1800w" sizes="100vw" width="1800" height="811" fetchpriority="high" alt="Grande piscine rectangulaire avec parasol et chaises longues, entourée de verdure">
+  <img src="images/piscine-aperitif.jpg" srcset="images/piscine-aperitif-800.jpg 800w, images/piscine-aperitif.jpg 1800w" sizes="(max-width: 40rem) 200vw, 100vw" width="1800" height="811" fetchpriority="high" alt="Deux verres sur une table au bord de la piscine, avec balancelle et chaises longues">
   <div class="large">
     <h1>Une maison sous les pins, entre mer et Verdon</h1>
     <p>Maison de vacances à louer à Flayosc, dans le Var : 4 chambres pour 9 personnes, une grande piscine privée et un parc arboré et clos de 4 000 m², au calme.</p>
