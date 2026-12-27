@@ -109,6 +109,7 @@ figcaption h3 { margin-bottom: .15rem; }
 /* Piscine */
 .bassin { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
 .bassin .photo:first-child { grid-column: 1 / -1; }
+.vues { display: grid; gap: 1rem; margin-top: 1rem; }
 
 /* Saisons */
 .saisons { background: var(--terre); color: var(--blanc); }
@@ -165,6 +166,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 @media (min-width: 40rem) {
   .grille, .trio { grid-template-columns: 1fr 1fr; }
   .colonnes { grid-template-columns: 1fr 1fr; }
+  .vues { grid-template-columns: repeat(3, 1fr); }
 }
 @media (min-width: 60rem) {
   .duo { grid-template-columns: 5fr 7fr; }
@@ -191,11 +193,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   "https://maison-flayosc.destenay.eu/images/piscine.jpg",
   "https://maison-flayosc.destenay.eu/images/piscine-transats.jpg",
   "https://maison-flayosc.destenay.eu/images/maison.jpg",
-  "https://maison-flayosc.destenay.eu/images/salon.jpg",
-  "https://maison-flayosc.destenay.eu/images/cuisine.jpg",
+  "https://maison-flayosc.destenay.eu/images/cuisine-claire.jpg",
   "https://maison-flayosc.destenay.eu/images/chambre-trois.jpg",
   "https://maison-flayosc.destenay.eu/images/chambre-double.jpg",
-  "https://maison-flayosc.destenay.eu/images/salle-de-bain.jpg"
+  "https://maison-flayosc.destenay.eu/images/salle-de-bain-douche.jpg"
  ],
  "address": {
   "@type": "PostalAddress",
@@ -279,6 +280,11 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         <button class="photo" type="button"><img src="images/piscine-marches.jpg" srcset="images/piscine-marches-800.jpg 800w, images/piscine-marches.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="810" loading="lazy" alt="Los escalones de la piscina y su agua azul"></button>
         <button class="photo" type="button"><img src="images/piscine-nuit.jpg" srcset="images/piscine-nuit-800.jpg 800w, images/piscine-nuit.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="811" loading="lazy" alt="La piscina iluminada de noche"></button>
       </div>
+      <div class="vues">
+        <button class="photo" type="button"><img src="images/piscine-longueur.jpg" srcset="images/piscine-longueur-800.jpg 800w, images/piscine-longueur.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="811" loading="lazy" alt="La piscina en toda su longitud, con sombrilla y tumbonas"></button>
+        <button class="photo" type="button"><img src="images/piscine-balancelle.jpg" srcset="images/piscine-balancelle-800.jpg 800w, images/piscine-balancelle.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="811" loading="lazy" alt="Los escalones de la piscina y el balancín, delante del jardín"></button>
+        <button class="photo" type="button"><img src="images/piscine-vue-haut.jpg" srcset="images/piscine-vue-haut-800.jpg 800w, images/piscine-vue-haut.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="La piscina vista desde arriba, entre los árboles"></button>
+      </div>
     </div>
   </section>
 
@@ -318,31 +324,23 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 
   <section>
     <div class="large">
-      <h2>Salón, cocina y terraza</h2>
+      <h2>Comedor, cocina y terraza</h2>
       <p class="chapo">Un interior provenzal, con vigas, baldosas de barro y una gran chimenea, abierto a la terraza.</p>
-      <div class="grille pieces">
+      <div class="grille">
         <figure>
-          <button class="photo" type="button"><img src="images/salon.jpg" srcset="images/salon-800.jpg 800w, images/salon.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Salón con sofá, vigas y chimenea de piedra"></button>
-          <figcaption><h3>El salón</h3>Sofá, sillones y chimenea de piedra.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/sejour.jpg" srcset="images/sejour-800.jpg 800w, images/sejour.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Comedor con mesa, baldosas de barro y chimenea"></button>
+          <button class="photo" type="button"><img src="images/sejour-table.jpg" srcset="images/sejour-table-800.jpg 800w, images/sejour-table.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Comedor con la mesa grande puesta, junto a la puerta de la terraza"></button>
           <figcaption><h3>El comedor</h3>Una mesa grande junto a la ventana.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/cuisine.jpg" srcset="images/cuisine-800.jpg 800w, images/cuisine.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Cocina de madera y azulejos"></button>
+          <button class="photo" type="button"><img src="images/cuisine-claire.jpg" srcset="images/cuisine-claire-800.jpg 800w, images/cuisine-claire.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Cocina de madera y azulejos"></button>
           <figcaption><h3>La cocina</h3>Placa de gas, horno, microondas, lavavajillas, cafetera, hervidor y tostadora.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/coin-repas.jpg" srcset="images/coin-repas-800.jpg 800w, images/coin-repas.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Mesa redonda junto a la puerta abierta a la terraza"></button>
-          <figcaption><h3>El rincón de comer</h3>Una mesa redonda que da a la terraza.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Desayuno servido en la terraza, bajo el toldo"></button>
+          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Desayuno servido en la terraza, bajo el toldo"></button>
           <figcaption><h3>La terraza</h3>Para desayunar bajo el toldo, frente al jardín.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/table-chenes.jpg" srcset="images/table-chenes-800.jpg 800w, images/table-chenes.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Mesa grande con sombrilla bajo el roble, delante de la casa"></button>
+          <button class="photo" type="button"><img src="images/table-chenes.jpg" srcset="images/table-chenes-800.jpg 800w, images/table-chenes.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Mesa grande con sombrilla bajo el roble, delante de la casa"></button>
           <figcaption><h3>La mesa bajo el roble</h3>Espacio y sombra para comer todos juntos.</figcaption>
         </figure>
       </div>
@@ -367,17 +365,13 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <figcaption><h3>El dormitorio de dos camas</h3>Dos camas individuales (90 × 190 cm).</figcaption>
         </figure>
       </div>
-      <div class="grille">
+      <div class="grille pieces">
         <figure>
           <button class="photo" type="button"><img src="images/chambre-jardin.jpg" srcset="images/chambre-jardin-800.jpg 800w, images/chambre-jardin.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1019" loading="lazy" alt="Dormitorio blanco con cama doble y mosquitera, en el anexo del jardín"></button>
-          <figcaption><h3>El dormitorio del jardín</h3>Una cama doble (140 × 190 cm) con mosquitera y un lavabo (agua fría). La ducha y el aseo están en la casa.</figcaption>
+          <figcaption><h3>El dormitorio del jardín</h3>Una cama doble (140 × 190 cm) con mosquitera y un lavabo. La ducha y el aseo están en la casa.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/annexe.jpg" srcset="images/annexe-800.jpg 800w, images/annexe.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Pequeño anexo blanco con puertas de madera, rodeado de pinos"></button>
-          <figcaption><h3>Su anexo, bajo los pinos</h3>Al fondo del jardín, para quienes prefieren algo de independencia. Abierto a partir de 7 viajeros.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/salle-de-bain.jpg" srcset="images/salle-de-bain-800.jpg 800w, images/salle-de-bain.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Baño amarillo con ducha a ras de suelo"></button>
+          <button class="photo" type="button"><img src="images/salle-de-bain-douche.jpg" srcset="images/salle-de-bain-douche-800.jpg 800w, images/salle-de-bain-douche.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1447" loading="lazy" alt="Baño amarillo con ducha a ras de suelo"></button>
           <figcaption><h3>El cuarto de baño</h3>Ducha a ras de suelo e inodoro suspendido.</figcaption>
         </figure>
         <figure>
@@ -421,7 +415,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       <div class="colonnes">
         <div>
           <h3>Equipamiento</h3>
-          <ul><li>Wifi por fibra óptica</li><li>Televisión</li><li>Camas hechas y toallas incluidas</li><li>Lavadora y lavavajillas</li><li>Microondas y congelador</li><li>Calefacción y chimenea</li><li>Barbacoa</li><li>Aparcamiento gratuito en el parque</li></ul>
+          <ul><li>Wifi por fibra óptica</li><li>Televisión</li><li>Camas hechas y toallas incluidas</li><li>Lavadora y lavavajillas</li><li>Microondas y congelador</li><li>Cafetera Nespresso</li><li>Calefacción y chimenea</li><li>Barbacoa</li><li>Aparcamiento gratuito en el parque</li></ul>
         </div>
         <div>
           <h3>Con niños</h3>
@@ -429,7 +423,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         </div>
         <div>
           <h3>Llegada y salida</h3>
-          <ul><li>Llegada entre las 15:00 y las 19:00</li><li>Salida antes de las 12:00</li><li>Llegada autónoma con caja de llaves</li></ul>
+          <ul><li>Llegada entre las 15:00 y las 19:00 (con caja de llaves después de las 19:00)</li><li>Salida antes de las 12:00</li><li>Llegada autónoma con caja de llaves</li></ul>
         </div>
         <div>
           <h3>A tener en cuenta</h3>

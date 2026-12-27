@@ -109,6 +109,7 @@ figcaption h3 { margin-bottom: .15rem; }
 /* Piscine */
 .bassin { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
 .bassin .photo:first-child { grid-column: 1 / -1; }
+.vues { display: grid; gap: 1rem; margin-top: 1rem; }
 
 /* Saisons */
 .saisons { background: var(--terre); color: var(--blanc); }
@@ -165,6 +166,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 @media (min-width: 40rem) {
   .grille, .trio { grid-template-columns: 1fr 1fr; }
   .colonnes { grid-template-columns: 1fr 1fr; }
+  .vues { grid-template-columns: repeat(3, 1fr); }
 }
 @media (min-width: 60rem) {
   .duo { grid-template-columns: 5fr 7fr; }
@@ -191,11 +193,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   "https://maison-flayosc.destenay.eu/images/piscine.jpg",
   "https://maison-flayosc.destenay.eu/images/piscine-transats.jpg",
   "https://maison-flayosc.destenay.eu/images/maison.jpg",
-  "https://maison-flayosc.destenay.eu/images/salon.jpg",
-  "https://maison-flayosc.destenay.eu/images/cuisine.jpg",
+  "https://maison-flayosc.destenay.eu/images/cuisine-claire.jpg",
   "https://maison-flayosc.destenay.eu/images/chambre-trois.jpg",
   "https://maison-flayosc.destenay.eu/images/chambre-double.jpg",
-  "https://maison-flayosc.destenay.eu/images/salle-de-bain.jpg"
+  "https://maison-flayosc.destenay.eu/images/salle-de-bain-douche.jpg"
  ],
  "address": {
   "@type": "PostalAddress",
@@ -279,6 +280,11 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         <button class="photo" type="button"><img src="images/piscine-marches.jpg" srcset="images/piscine-marches-800.jpg 800w, images/piscine-marches.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="810" loading="lazy" alt="De treden van het zwembad en het blauwe water"></button>
         <button class="photo" type="button"><img src="images/piscine-nuit.jpg" srcset="images/piscine-nuit-800.jpg 800w, images/piscine-nuit.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="811" loading="lazy" alt="Het verlichte zwembad bij nacht"></button>
       </div>
+      <div class="vues">
+        <button class="photo" type="button"><img src="images/piscine-longueur.jpg" srcset="images/piscine-longueur-800.jpg 800w, images/piscine-longueur.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="811" loading="lazy" alt="Het zwembad over de hele lengte, met parasol en ligstoelen"></button>
+        <button class="photo" type="button"><img src="images/piscine-balancelle.jpg" srcset="images/piscine-balancelle-800.jpg 800w, images/piscine-balancelle.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="811" loading="lazy" alt="De treden van het zwembad en de schommelbank, met de tuin erachter"></button>
+        <button class="photo" type="button"><img src="images/piscine-vue-haut.jpg" srcset="images/piscine-vue-haut-800.jpg 800w, images/piscine-vue-haut.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Het zwembad van bovenaf, tussen de bomen"></button>
+      </div>
     </div>
   </section>
 
@@ -320,29 +326,21 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     <div class="large">
       <h2>De woonruimtes</h2>
       <p class="chapo">Een Provençaals interieur met balken, terracotta tegels en een grote open haard, met toegang tot het terras.</p>
-      <div class="grille pieces">
+      <div class="grille">
         <figure>
-          <button class="photo" type="button"><img src="images/salon.jpg" srcset="images/salon-800.jpg 800w, images/salon.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Zithoek met bank, balken en stenen open haard"></button>
-          <figcaption><h3>De zithoek</h3>Bank, fauteuils en een stenen open haard.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/sejour.jpg" srcset="images/sejour-800.jpg 800w, images/sejour.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Eetkamer met tafel, terracotta tegels en open haard"></button>
+          <button class="photo" type="button"><img src="images/sejour-table.jpg" srcset="images/sejour-table-800.jpg 800w, images/sejour-table.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Eetkamer met de grote gedekte tafel bij de terrasdeuren"></button>
           <figcaption><h3>De eetkamer</h3>Een grote tafel bij het raam.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/cuisine.jpg" srcset="images/cuisine-800.jpg 800w, images/cuisine.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Keuken met hout en tegels"></button>
+          <button class="photo" type="button"><img src="images/cuisine-claire.jpg" srcset="images/cuisine-claire-800.jpg 800w, images/cuisine-claire.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Keuken met hout en tegels"></button>
           <figcaption><h3>De keuken</h3>Gaskookplaat, oven, magnetron, vaatwasser, koffiezetapparaat, waterkoker en broodrooster.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/coin-repas.jpg" srcset="images/coin-repas-800.jpg 800w, images/coin-repas.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Ronde tafel bij de open terrasdeur"></button>
-          <figcaption><h3>De eethoek</h3>Een ronde tafel met uitzicht op het terras.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Ontbijt op het terras, onder het zonnescherm"></button>
+          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Ontbijt op het terras, onder het zonnescherm"></button>
           <figcaption><h3>Het terras</h3>Voor het ontbijt onder het zonnescherm, met uitzicht op de tuin.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/table-chenes.jpg" srcset="images/table-chenes-800.jpg 800w, images/table-chenes.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Grote tafel met parasol onder de eik, voor het huis"></button>
+          <button class="photo" type="button"><img src="images/table-chenes.jpg" srcset="images/table-chenes-800.jpg 800w, images/table-chenes.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Grote tafel met parasol onder de eik, voor het huis"></button>
           <figcaption><h3>De tafel onder de eik</h3>Ruimte en schaduw om samen te eten.</figcaption>
         </figure>
       </div>
@@ -367,17 +365,13 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <figcaption><h3>De kamer met twee bedden</h3>Twee eenpersoonsbedden (90 × 190 cm).</figcaption>
         </figure>
       </div>
-      <div class="grille">
+      <div class="grille pieces">
         <figure>
           <button class="photo" type="button"><img src="images/chambre-jardin.jpg" srcset="images/chambre-jardin-800.jpg 800w, images/chambre-jardin.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1019" loading="lazy" alt="Witte kamer met tweepersoonsbed en klamboe, in het bijgebouw"></button>
-          <figcaption><h3>De tuinkamer</h3>Een tweepersoonsbed (140 × 190 cm) met klamboe en een wastafel (koud water). De douche en het toilet zijn in het huis.</figcaption>
+          <figcaption><h3>De tuinkamer</h3>Een tweepersoonsbed (140 × 190 cm) met klamboe en een wastafel. De douche en het toilet zijn in het huis.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/annexe.jpg" srcset="images/annexe-800.jpg 800w, images/annexe.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Klein wit bijgebouw met houten deuren, tussen de dennen"></button>
-          <figcaption><h3>Het bijgebouw onder de dennen</h3>Achter in de tuin, voor wie graag wat privacy heeft. Open vanaf 7 gasten.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/salle-de-bain.jpg" srcset="images/salle-de-bain-800.jpg 800w, images/salle-de-bain.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Gele badkamer met inloopdouche"></button>
+          <button class="photo" type="button"><img src="images/salle-de-bain-douche.jpg" srcset="images/salle-de-bain-douche-800.jpg 800w, images/salle-de-bain-douche.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1447" loading="lazy" alt="Gele badkamer met inloopdouche"></button>
           <figcaption><h3>De badkamer</h3>Inloopdouche en hangend toilet.</figcaption>
         </figure>
         <figure>
@@ -421,7 +415,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       <div class="colonnes">
         <div>
           <h3>Voorzieningen</h3>
-          <ul><li>Wifi via glasvezel</li><li>Televisie</li><li>Opgemaakte bedden en handdoeken</li><li>Wasmachine en vaatwasser</li><li>Magnetron en vriezer</li><li>Verwarming en open haard</li><li>Barbecue</li><li>Gratis parkeren op het terrein</li></ul>
+          <ul><li>Wifi via glasvezel</li><li>Televisie</li><li>Opgemaakte bedden en handdoeken</li><li>Wasmachine en vaatwasser</li><li>Magnetron en vriezer</li><li>Nespresso-apparaat</li><li>Verwarming en open haard</li><li>Barbecue</li><li>Gratis parkeren op het terrein</li></ul>
         </div>
         <div>
           <h3>Met kinderen</h3>
@@ -429,7 +423,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         </div>
         <div>
           <h3>Aankomst en vertrek</h3>
-          <ul><li>Aankomst tussen 15.00 en 19.00 uur</li><li>Vertrek vóór 12.00 uur</li><li>Zelf inchecken met sleutelkastje</li></ul>
+          <ul><li>Aankomst tussen 15.00 en 19.00 uur (na 19.00 uur via het sleutelkastje)</li><li>Vertrek vóór 12.00 uur</li><li>Zelf inchecken met sleutelkastje</li></ul>
         </div>
         <div>
           <h3>Let op</h3>
