@@ -103,8 +103,6 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .grille { display: grid; gap: 2rem 1.5rem; margin-top: 2.5rem; }
 figcaption { margin-top: .75rem; color: var(--brume); font-size: 1rem; line-height: 1.5; }
 figcaption h3 { margin-bottom: .15rem; }
-.salles figure:last-child { grid-column: 1 / -1; }
-.paire { display: grid; gap: 1rem; }
 
 .chambres, .piscine { background: var(--blanc); }
 
@@ -175,9 +173,8 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 @media (min-width: 40rem) {
   .grille, .trio { grid-template-columns: 1fr 1fr; }
   .colonnes { grid-template-columns: 1fr 1fr; }
-  .vues { grid-template-columns: repeat(3, 1fr); }
+  .vues, .salles { grid-template-columns: repeat(3, 1fr); }
   .bassin { grid-template-columns: 1fr 1fr; }
-  .paire { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 }
 @media (min-width: 60rem) {
   .duo { grid-template-columns: 5fr 7fr; }
@@ -354,20 +351,35 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <figcaption><h3>Sitting room</h3>Sofa, armchairs, television and a large stone fireplace.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/cuisine-claire.jpg" srcset="images/cuisine-claire-800.jpg 800w, images/cuisine-claire.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Wood and tile kitchen"></button>
+          <button class="photo" type="button"><img src="images/cuisine-claire.jpg" srcset="images/cuisine-claire-800.jpg 800w, images/cuisine-claire.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Wood and tile kitchen"></button>
           <figcaption><h3>Kitchen</h3>Gas hob, oven, microwave, dishwasher, coffee machine, kettle and toaster.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Breakfast served on the terrace, under the awning"></button>
+          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Breakfast served on the terrace, under the awning"></button>
           <figcaption><h3>Terrace</h3>For breakfast under the awning, facing the garden.</figcaption>
         </figure>
         <figure>
-          <div class="paire">
-            <button class="photo" type="button"><img src="images/table-chenes.jpg" srcset="images/table-chenes-800.jpg 800w, images/table-chenes.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Large table and parasol under the oak, in front of the house"></button>
-            <button class="photo" type="button"><img src="images/table-dressee.jpg" srcset="images/table-dressee-800.jpg 800w, images/table-dressee.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1013" loading="lazy" alt="Table laid for a large group, with a parasol, under the oak"></button>
-          </div>
+          <button class="photo" type="button"><img src="images/table-chenes.jpg" srcset="images/table-chenes-800.jpg 800w, images/table-chenes.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Large table and parasol under the oak, in front of the house"></button>
           <figcaption><h3>The table under the oak</h3>Space and shade for big meals together.</figcaption>
         </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="saisons">
+    <div class="large">
+      <h2>Board games and library</h2>
+      <div class="grille">
+        <div>
+          <button class="photo" type="button"><img src="images/jeux-societe.jpg" srcset="images/jeux-societe-800.jpg 800w, images/jeux-societe.jpg 1139w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1139" height="1800" loading="lazy" style="object-position: 50% 32%" alt="Shelves of board games: Scrabble, Cluedo, Uno, Mille Bornes"></button>
+          <h3>Board games</h3>
+          <p>Scrabble, Cluedo, Uno, Mille Bornes, Trivial Pursuit… for evenings with family or friends. The games are French editions.</p>
+        </div>
+        <div>
+          <button class="photo" type="button"><img src="images/bibliotheque.jpg" srcset="images/bibliotheque-800.jpg 800w, images/bibliotheque.jpg 1139w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1139" height="1800" loading="lazy" style="object-position: 50% 53%" alt="Wooden bookcase with novels, comics and children's books"></button>
+          <h3>The library</h3>
+          <p>Novels, comics, children's books and local guides, mostly in French.</p>
+        </div>
       </div>
     </div>
   </section>
