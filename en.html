@@ -187,6 +187,8 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   .colonnes { grid-template-columns: repeat(4, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bouton { transition: none; } }
+.grille .pleine { grid-column: 1 / -1; }
+@media (min-width: 40rem) { .grille .pleine .photo, .grille .pleine img { aspect-ratio: 20 / 9; } }
 </style>
 <script type="application/ld+json">
 {
@@ -348,6 +350,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       <h2>Living areas</h2>
       <p class="chapo">A Provençal interior with beams, terracotta tiles and a large fireplace, opening onto the terrace.</p>
       <div class="grille">
+        <figure class="pleine">
+          <button class="photo" type="button"><img src="images/salon-cheminee.jpg" srcset="images/salon-cheminee-800.jpg 800w, images/salon-cheminee.jpg 1800w" sizes="(min-width: 75rem) 70rem, 90vw" width="1800" height="811" loading="lazy" alt="Sitting room with sofa, armchairs, terracotta tiles and a large stone fireplace"></button>
+          <figcaption><h3>Sitting room</h3>Sofa, armchairs, television and a large stone fireplace.</figcaption>
+        </figure>
         <figure>
           <button class="photo" type="button"><img src="images/sejour-table.jpg" srcset="images/sejour-table-800.jpg 800w, images/sejour-table.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Dining room with the large table set for a meal, by the terrace doors"></button>
           <figcaption><h3>Dining room</h3>A large table by the window.</figcaption>
