@@ -20,15 +20,15 @@
 <link rel="alternate" hreflang="x-default" href="https://maison-flayosc.destenay.eu/en.html">
 <style>
 :root {
-  --terre: #7d3520;
-  --terre-fonce: #431c12;
-  --bassin: #8fd8e0;
-  --bassin-vif: #b2e8ee;
-  --lin: #fbf7f1;
+  --terre: #574a80;
+  --terre-fonce: #2f2749;
+  --bassin: #f3d48f;
+  --bassin-vif: #f8e2b2;
+  --lin: #f8f6fb;
   --blanc: #ffffff;
-  --encre: #2e211c;
-  --brume: #6e5a4f;
-  --trait: #e6d9cc;
+  --encre: #28242f;
+  --brume: #615a6e;
+  --trait: #dfd9e8;
   --marge: clamp(1.25rem, 5vw, 4.5rem);
   --police: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Roboto, sans-serif;
 }
@@ -57,10 +57,10 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .ouverture .large { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(2.25rem, 5vw, 4rem); }
 .ouverture h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.4vw, 4.75rem); }
 .ouverture p { max-width: 35rem; margin: 1.1rem 0 1.75rem; font-size: 1.15rem; line-height: 1.5; }
-.ouverture h1, .ouverture p { text-shadow: 0 0 2px rgba(38,16,10,.9), 0 1px 4px rgba(38,16,10,.9), 0 0 10px rgba(38,16,10,.8), 0 0 22px rgba(38,16,10,.7); }
+.ouverture h1, .ouverture p { text-shadow: 0 0 2px rgba(24,18,40,.9), 0 1px 4px rgba(24,18,40,.9), 0 0 10px rgba(24,18,40,.8), 0 0 22px rgba(24,18,40,.7); }
 .ouverture p { font-weight: 600; }
 .langues { position: absolute; z-index: 2; top: 1rem; right: var(--marge); font-size: .95rem; font-weight: 600; }
-.langues summary { display: flex; align-items: center; justify-content: center; gap: .4rem; min-width: 3.75rem; min-height: 2.75rem; margin-left: auto; width: fit-content; border-radius: .5rem; background: rgba(67,28,18,.6); cursor: pointer; list-style: none; }
+.langues summary { display: flex; align-items: center; justify-content: center; gap: .4rem; min-width: 3.75rem; min-height: 2.75rem; margin-left: auto; width: fit-content; border-radius: .5rem; background: rgba(47,39,73,.6); cursor: pointer; list-style: none; }
 .langues summary::-webkit-details-marker { display: none; }
 .langues summary::after { content: ""; width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.12rem) rotate(45deg); }
 .langues summary:hover, .langues[open] summary { background: var(--terre-fonce); }
@@ -84,7 +84,7 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .vedettes li { padding: 1.4rem; border-radius: .5rem; background: var(--terre); color: var(--blanc); }
 .vedettes svg { width: 3.25rem; height: 3.25rem; padding: .6rem; border-radius: .5rem; background: var(--bassin); color: var(--terre-fonce); }
 .vedettes h3 { color: var(--blanc); font-size: 1.35rem; }
-.vedettes p { margin-top: .25rem; color: #f3dfd3; }
+.vedettes p { margin-top: .25rem; color: #e6e0f2; }
 .details { gap: 1.4rem 1.75rem; }
 .details svg { width: 1.9rem; height: 1.9rem; color: var(--terre); }
 .details h3 { font-size: 1.0625rem; }
@@ -109,15 +109,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .chambres, .piscine { background: var(--blanc); }
 
 /* Piscine */
-.bassin { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
-.bassin .photo:first-child { grid-column: 1 / -1; }
+.bassin { display: grid; gap: 1rem; margin-top: 2.5rem; }
 .vues { display: grid; gap: 1rem; margin-top: 1rem; }
 
 /* Saisons */
 .saisons { background: var(--terre); color: var(--blanc); }
 .saisons h2, .saisons h3 { color: var(--blanc); }
 .saisons h3 { font-size: 1.5rem; margin: 1.25rem 0 .4rem; }
-.saisons p { color: #f3dfd3; }
+.saisons p { color: #e6e0f2; }
 .saisons .grille { gap: 2.5rem; }
 
 /* Distances */
@@ -145,7 +144,7 @@ figcaption h3 { margin-bottom: .15rem; }
 /* Réservation */
 .reserver { background: var(--terre-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
-.reserver p { max-width: 36rem; margin: 1rem 0 1.75rem; color: #f3dfd3; }
+.reserver p { max-width: 36rem; margin: 1rem 0 1.75rem; color: #e6e0f2; }
 .question { max-width: 36rem; margin-top: 1.5rem; }
 .question summary { display: inline-block; padding: .5rem 0; font-weight: 600; text-decoration: underline; text-underline-offset: .25em; cursor: pointer; list-style: none; }
 .question summary::-webkit-details-marker { display: none; }
@@ -157,13 +156,13 @@ figcaption h3 { margin-bottom: .15rem; }
 .question textarea { resize: vertical; }
 .question button { justify-self: start; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
 .question button:disabled { opacity: .6; cursor: default; }
-.question small { color: #dcc0b2; font-size: .9rem; line-height: 1.5; }
+.question small { color: #c9c0dc; font-size: .9rem; line-height: 1.5; }
 .question .retour { margin: 1rem 0 0; color: var(--blanc); font-weight: 600; }
-footer { background: var(--terre-fonce); color: #dcc0b2; font-size: .95rem; }
+footer { background: var(--terre-fonce); color: #c9c0dc; font-size: .95rem; }
 footer .large { padding-block: 1.5rem; border-top: 1px solid rgba(255,255,255,.15); }
 
 /* Agrandissement */
-dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 1rem; border: 0; background: #1a0c07; color: var(--blanc); }
+dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 1rem; border: 0; background: #130f1e; color: var(--blanc); }
 dialog[open] { display: grid; grid-template-rows: auto 1fr auto; justify-items: center; gap: .75rem; }
 dialog img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
 dialog button { font: inherit; font-weight: 600; padding: .6rem 1.1rem; border: 1px solid rgba(255,255,255,.45); border-radius: .5rem; background: transparent; color: inherit; cursor: pointer; }
@@ -176,16 +175,14 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 @media (min-width: 40rem) {
   .grille, .trio { grid-template-columns: 1fr 1fr; }
   .colonnes { grid-template-columns: 1fr 1fr; }
-  .vues, .salles { grid-template-columns: repeat(3, 1fr); }
+  .vues { grid-template-columns: repeat(3, 1fr); }
+  .bassin { grid-template-columns: 1fr 1fr; }
   .paire { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 }
 @media (min-width: 60rem) {
   .duo { grid-template-columns: 5fr 7fr; }
   .duo.inverse { grid-template-columns: 7fr 5fr; }
   .pieces { grid-template-columns: repeat(3, 1fr); }
-  .bassin { grid-template-columns: 2fr 1fr; }
-  .bassin .photo:first-child { position: relative; grid-column: 1; grid-row: span 2; }
-  .bassin .photo:first-child img { position: absolute; inset: 0; height: 100%; }
   .trio { grid-template-columns: repeat(3, 1fr); }
   .colonnes { grid-template-columns: repeat(4, 1fr); }
 }
@@ -209,7 +206,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   "https://maison-flayosc.destenay.eu/images/cuisine-claire.jpg",
   "https://maison-flayosc.destenay.eu/images/chambre-trois.jpg",
   "https://maison-flayosc.destenay.eu/images/chambre-double.jpg",
-  "https://maison-flayosc.destenay.eu/images/salle-de-bain-douche.jpg"
+  "https://maison-flayosc.destenay.eu/images/salon-cheminee.jpg"
  ],
  "address": {
   "@type": "PostalAddress",
@@ -302,9 +299,8 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       <h2>Una gran piscina solo para ustedes</h2>
       <p class="chapo">La piscina de 9 × 4 m es privada y no se ve desde fuera. Se renovó en la primavera de 2026 y tiene escalones para entrar en el agua con comodidad. Alrededor hay una sombrilla, tumbonas y un balancín. La piscina está abierta en temporada.</p>
       <div class="bassin">
-        <button class="photo" type="button"><img src="images/piscine-transats.jpg" srcset="images/piscine-transats-800.jpg 800w, images/piscine-transats.jpg 1800w" sizes="(min-width: 60rem) 48rem, 90vw" width="1800" height="811" loading="lazy" alt="Tumbonas y mesa con dos copas junto a la piscina"></button>
-        <button class="photo" type="button"><img src="images/piscine-marches.jpg" srcset="images/piscine-marches-800.jpg 800w, images/piscine-marches.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="810" loading="lazy" alt="Los escalones de la piscina y su agua azul"></button>
-        <button class="photo" type="button"><img src="images/piscine-nuit.jpg" srcset="images/piscine-nuit-800.jpg 800w, images/piscine-nuit.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="811" loading="lazy" alt="La piscina iluminada de noche"></button>
+        <button class="photo" type="button"><img src="images/piscine-transats.jpg" srcset="images/piscine-transats-800.jpg 800w, images/piscine-transats.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="811" loading="lazy" alt="Tumbonas y mesa con dos copas junto a la piscina"></button>
+        <button class="photo" type="button"><img src="images/piscine-nuit.jpg" srcset="images/piscine-nuit-800.jpg 800w, images/piscine-nuit.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="811" loading="lazy" alt="La piscina iluminada de noche"></button>
       </div>
       <div class="vues">
         <button class="photo" type="button"><img src="images/piscine-longueur.jpg" srcset="images/piscine-longueur-800.jpg 800w, images/piscine-longueur.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="811" loading="lazy" alt="La piscina en toda su longitud, con sombrilla y tumbonas"></button>
@@ -350,7 +346,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 
   <section>
     <div class="large">
-      <h2>Comedor, cocina y terraza</h2>
+      <h2>Salón, cocina y terraza</h2>
       <p class="chapo">Un interior provenzal, con vigas, baldosas de barro y una gran chimenea, abierto a la terraza.</p>
       <div class="grille salles">
         <figure class="pleine">
@@ -358,15 +354,11 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <figcaption><h3>El salón</h3>Sofá, sillones, televisión y una gran chimenea de piedra.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/sejour-table.jpg" srcset="images/sejour-table-800.jpg 800w, images/sejour-table.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Comedor con la mesa grande puesta, junto a la puerta de la terraza"></button>
-          <figcaption><h3>El comedor</h3>Una mesa grande junto a la ventana.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/cuisine-claire.jpg" srcset="images/cuisine-claire-800.jpg 800w, images/cuisine-claire.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Cocina de madera y azulejos"></button>
+          <button class="photo" type="button"><img src="images/cuisine-claire.jpg" srcset="images/cuisine-claire-800.jpg 800w, images/cuisine-claire.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Cocina de madera y azulejos"></button>
           <figcaption><h3>La cocina</h3>Placa de gas, horno, microondas, lavavajillas, cafetera, hervidor y tostadora.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 30vw, 90vw" width="1800" height="1014" loading="lazy" alt="Desayuno servido en la terraza, bajo el toldo"></button>
+          <button class="photo" type="button"><img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Desayuno servido en la terraza, bajo el toldo"></button>
           <figcaption><h3>La terraza</h3>Para desayunar bajo el toldo, frente al jardín.</figcaption>
         </figure>
         <figure>
@@ -384,28 +376,22 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     <div class="large">
       <h2>Cuatro dormitorios, nueve plazas</h2>
       <p class="chapo">Tres dormitorios están en la casa, con ventilador de techo y mosquiteras. El cuarto está en un pequeño anexo al fondo del jardín.</p>
-      <div class="grille pieces">
+      <div class="grille">
         <figure>
-          <button class="photo" type="button"><img src="images/chambre-trois.jpg" srcset="images/chambre-trois-800.jpg 800w, images/chambre-trois.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Dormitorio con una cama doble, una individual y una puerta acristalada"></button>
+          <button class="photo" type="button"><img src="images/chambre-trois.jpg" srcset="images/chambre-trois-800.jpg 800w, images/chambre-trois.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Dormitorio con una cama doble, una individual y una puerta acristalada"></button>
           <figcaption><h3>El dormitorio para tres</h3>Una cama doble (140 × 190 cm) y una individual (90 × 190 cm), con puerta acristalada al jardín.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/chambre-double.jpg" srcset="images/chambre-double-800.jpg 800w, images/chambre-double.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1560" loading="lazy" alt="Dormitorio con cama doble y ventana a los árboles"></button>
+          <button class="photo" type="button"><img src="images/chambre-double.jpg" srcset="images/chambre-double-800.jpg 800w, images/chambre-double.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1560" loading="lazy" alt="Dormitorio con cama doble y ventana a los árboles"></button>
           <figcaption><h3>El dormitorio doble</h3>Una cama doble (140 × 190 cm) y un televisor.</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/chambre-lits-simples.jpg" srcset="images/chambre-lits-simples-800.jpg 800w, images/chambre-lits-simples.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="994" loading="lazy" alt="Dormitorio con dos camas individuales"></button>
+          <button class="photo" type="button"><img src="images/chambre-lits-simples.jpg" srcset="images/chambre-lits-simples-800.jpg 800w, images/chambre-lits-simples.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="994" loading="lazy" alt="Dormitorio con dos camas individuales"></button>
           <figcaption><h3>El dormitorio de dos camas</h3>Dos camas individuales (90 × 190 cm).</figcaption>
         </figure>
-      </div>
-      <div class="grille">
         <figure>
           <button class="photo" type="button"><img src="images/chambre-jardin.jpg" srcset="images/chambre-jardin-800.jpg 800w, images/chambre-jardin.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1019" loading="lazy" alt="Dormitorio blanco con cama doble y mosquitera, en el anexo del jardín"></button>
-          <figcaption><h3>El dormitorio del jardín</h3>Una cama doble (140 × 190 cm) con mosquitera y un lavabo.</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/salle-de-bain-douche.jpg" srcset="images/salle-de-bain-douche-800.jpg 800w, images/salle-de-bain-douche.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1447" loading="lazy" alt="Baño amarillo con ducha a ras de suelo"></button>
-          <figcaption><h3>El cuarto de baño</h3>Ducha a ras de suelo e inodoro suspendido.</figcaption>
+          <figcaption><h3>El dormitorio en el anexo del jardín</h3>Una cama doble (140 × 190 cm) con mosquitera y un lavabo.</figcaption>
         </figure>
       </div>
     </div>
@@ -421,17 +407,21 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         <div><dt>El mar</dt><dd>45 min en coche</dd></div>
         <div><dt>Lago de Sainte-Croix (Verdon)</dt><dd>1 h en coche</dd></div>
       </dl>
-      <div class="trio">
+      <div class="grille">
         <figure>
-          <button class="photo" type="button"><img src="images/marche.jpg" srcset="images/marche-800.jpg 800w, images/marche.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Mercado bajo los plátanos en Flayosc"></button>
+          <button class="photo" type="button"><img src="images/marche.jpg" srcset="images/marche-800.jpg 800w, images/marche.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Mercado bajo los plátanos en Flayosc"></button>
           <figcaption>El mercado de Flayosc</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/lavande.jpg" srcset="images/lavande-800.jpg 800w, images/lavande.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Campo de lavanda en flor"></button>
+          <button class="photo" type="button"><img src="images/plan-eau-salernes.jpg" srcset="images/plan-eau-salernes-800.jpg 800w, images/plan-eau-salernes.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1125" loading="lazy" alt="Bañistas en el lago de Salernes, junto al puente antiguo"></button>
+          <figcaption>El lago de baño de Salernes</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/lavande.jpg" srcset="images/lavande-800.jpg 800w, images/lavande.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Campo de lavanda en flor"></button>
           <figcaption>Los campos de lavanda de la Provenza</figcaption>
         </figure>
         <figure>
-          <button class="photo" type="button"><img src="images/verdon.jpg" srcset="images/verdon-800.jpg 800w, images/verdon.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="2806" loading="lazy" alt="Acantilados y río en las gargantas del Verdon"></button>
+          <button class="photo" type="button"><img src="images/verdon.jpg" srcset="images/verdon-800.jpg 800w, images/verdon.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="2806" loading="lazy" alt="Acantilados y río en las gargantas del Verdon"></button>
           <figcaption>Las gargantas del Verdon</figcaption>
         </figure>
       </div>
