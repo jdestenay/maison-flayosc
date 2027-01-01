@@ -51,6 +51,8 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 
 .bouton { display: inline-block; padding: .85rem 1.5rem; border-radius: .5rem; background: var(--bassin); color: var(--terre-fonce); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s; }
 .bouton:hover { background: var(--bassin-vif); }
+.bouton.clair { background: rgba(47,39,73,.6); color: var(--blanc); box-shadow: inset 0 0 0 2px rgba(255,255,255,.7); }
+.bouton.clair:hover { background: var(--terre); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
 
 /* Ouverture */
@@ -265,7 +267,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   <div class="large">
     <h1>Una casa entre pinos, entre el mar y el Verdon</h1>
     <p>Casa de vacaciones en alquiler por semanas en Flayosc, en el Var: 4 dormitorios para 9 personas, una gran piscina privada y un parque arbolado, vallado y tranquilo de 4000 m².</p>
-    <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-es-haut" data-goatcounter-title="Clic vers Airbnb (es, haut de page)">Ver disponibilidad en Airbnb</a>
+    <div class="actions">
+      <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-es-haut" data-goatcounter-title="Clic vers Airbnb (es, haut de page)">Ver disponibilidad en Airbnb</a>
+      <a class="bouton clair" href="que-faire-es.html" data-goatcounter-click="region-es-haut" data-goatcounter-title="Que faire dans la région (es, haut de page)">Qué hacer en la región</a>
+    </div>
   </div>
 </header>
 
@@ -428,24 +433,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         <div><dt>El mar</dt><dd>45 min en coche</dd></div>
         <div><dt>Lago de Sainte-Croix (Verdon)</dt><dd>1 h en coche</dd></div>
       </dl>
-      <div class="grille">
-        <figure>
-          <button class="photo" type="button"><img src="images/marche.jpg" srcset="images/marche-800.jpg 800w, images/marche.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Mercado bajo los plátanos en Flayosc"></button>
-          <figcaption>El mercado de Flayosc</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/plan-eau-salernes-pont.jpg" srcset="images/plan-eau-salernes-pont-800.jpg 800w, images/plan-eau-salernes-pont.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1013" loading="lazy" alt="Bañistas en el lago de Salernes, junto al puente antiguo"></button>
-          <figcaption>El lago de baño de Salernes</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/lavande.jpg" srcset="images/lavande-800.jpg 800w, images/lavande.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Campo de lavanda en flor"></button>
-          <figcaption>Los campos de lavanda de la Provenza</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/verdon.jpg" srcset="images/verdon-800.jpg 800w, images/verdon.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="2806" loading="lazy" alt="Acantilados y río en las gargantas del Verdon"></button>
-          <figcaption>Las gargantas del Verdon</figcaption>
-        </figure>
-      </div>
+      <a class="bouton" style="margin-top:1.75rem" href="que-faire-es.html" data-goatcounter-click="region-es-autour" data-goatcounter-title="Que faire dans la région (es, temps de trajet)">Qué hacer en la región</a>
     </div>
   </section>
 

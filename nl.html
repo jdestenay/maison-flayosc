@@ -51,6 +51,8 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 
 .bouton { display: inline-block; padding: .85rem 1.5rem; border-radius: .5rem; background: var(--bassin); color: var(--terre-fonce); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s; }
 .bouton:hover { background: var(--bassin-vif); }
+.bouton.clair { background: rgba(47,39,73,.6); color: var(--blanc); box-shadow: inset 0 0 0 2px rgba(255,255,255,.7); }
+.bouton.clair:hover { background: var(--terre); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
 
 /* Ouverture */
@@ -265,7 +267,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   <div class="large">
     <h1>Een huis onder de dennen, tussen zee en Verdon</h1>
     <p>Vakantiehuis per week te huur in Flayosc, in de Var: 4 slaapkamers voor 9 personen, een groot privézwembad en een rustige, omheinde tuin met bomen van 4.000 m².</p>
-    <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-nl-haut" data-goatcounter-title="Clic vers Airbnb (nl, haut de page)">Bekijk de beschikbaarheid op Airbnb</a>
+    <div class="actions">
+      <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-nl-haut" data-goatcounter-title="Clic vers Airbnb (nl, haut de page)">Bekijk de beschikbaarheid op Airbnb</a>
+      <a class="bouton clair" href="que-faire-nl.html" data-goatcounter-click="region-nl-haut" data-goatcounter-title="Que faire dans la région (nl, haut de page)">Wat te doen in de omgeving</a>
+    </div>
   </div>
 </header>
 
@@ -428,24 +433,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         <div><dt>De zee</dt><dd>45 min rijden</dd></div>
         <div><dt>Meer van Sainte-Croix (Verdon)</dt><dd>1 uur rijden</dd></div>
       </dl>
-      <div class="grille">
-        <figure>
-          <button class="photo" type="button"><img src="images/marche.jpg" srcset="images/marche-800.jpg 800w, images/marche.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Markt onder de platanen in Flayosc"></button>
-          <figcaption>De markt in Flayosc</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/plan-eau-salernes-pont.jpg" srcset="images/plan-eau-salernes-pont-800.jpg 800w, images/plan-eau-salernes-pont.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1013" loading="lazy" alt="Zwemmen in het meer van Salernes, bij de oude brug"></button>
-          <figcaption>Het zwemmeer van Salernes</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/lavande.jpg" srcset="images/lavande-800.jpg 800w, images/lavande.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Bloeiend lavendelveld"></button>
-          <figcaption>Lavendelvelden in de Provence</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/verdon.jpg" srcset="images/verdon-800.jpg 800w, images/verdon.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="2806" loading="lazy" alt="Rotswanden en rivier in de Gorges du Verdon"></button>
-          <figcaption>De Gorges du Verdon</figcaption>
-        </figure>
-      </div>
+      <a class="bouton" style="margin-top:1.75rem" href="que-faire-nl.html" data-goatcounter-click="region-nl-autour" data-goatcounter-title="Que faire dans la région (nl, temps de trajet)">Wat te doen in de omgeving</a>
     </div>
   </section>
 

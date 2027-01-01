@@ -51,6 +51,8 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 
 .bouton { display: inline-block; padding: .85rem 1.5rem; border-radius: .5rem; background: var(--bassin); color: var(--terre-fonce); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s; }
 .bouton:hover { background: var(--bassin-vif); }
+.bouton.clair { background: rgba(47,39,73,.6); color: var(--blanc); box-shadow: inset 0 0 0 2px rgba(255,255,255,.7); }
+.bouton.clair:hover { background: var(--terre); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
 
 /* Ouverture */
@@ -265,7 +267,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   <div class="large">
     <h1>松林中的度假屋，介于海与峡谷之间</h1>
     <p>度假屋按周出租，位于法国瓦尔省（Var）的Flayosc：4间卧室，可住9人，配有大型私人泳池和4,000平方米宁静的封闭式林木庭院。</p>
-    <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-zh-haut" data-goatcounter-title="Clic vers Airbnb (zh, haut de page)">在Airbnb查看空房</a>
+    <div class="actions">
+      <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-zh-haut" data-goatcounter-title="Clic vers Airbnb (zh, haut de page)">在Airbnb查看空房</a>
+      <a class="bouton clair" href="que-faire-zh.html" data-goatcounter-click="region-zh-haut" data-goatcounter-title="Que faire dans la région (zh, haut de page)">周边游玩推荐</a>
+    </div>
   </div>
 </header>
 
@@ -428,24 +433,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         <div><dt>海边</dt><dd>车程45分钟</dd></div>
         <div><dt>圣十字湖（Lac de Sainte-Croix，韦尔东）</dt><dd>车程1小时</dd></div>
       </dl>
-      <div class="grille">
-        <figure>
-          <button class="photo" type="button"><img src="images/marche.jpg" srcset="images/marche-800.jpg 800w, images/marche.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Flayosc梧桐树下的集市"></button>
-          <figcaption>Flayosc的集市</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/plan-eau-salernes-pont.jpg" srcset="images/plan-eau-salernes-pont-800.jpg 800w, images/plan-eau-salernes-pont.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1013" loading="lazy" alt="在Salernes古桥旁的湖中游泳"></button>
-          <figcaption>Salernes湖滨浴场</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/lavande.jpg" srcset="images/lavande-800.jpg 800w, images/lavande.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="盛开的薰衣草田"></button>
-          <figcaption>普罗旺斯的薰衣草田</figcaption>
-        </figure>
-        <figure>
-          <button class="photo" type="button"><img src="images/verdon.jpg" srcset="images/verdon-800.jpg 800w, images/verdon.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="2806" loading="lazy" alt="韦尔东峡谷的悬崖与河流"></button>
-          <figcaption>韦尔东峡谷</figcaption>
-        </figure>
-      </div>
+      <a class="bouton" style="margin-top:1.75rem" href="que-faire-zh.html" data-goatcounter-click="region-zh-autour" data-goatcounter-title="Que faire dans la région (zh, temps de trajet)">周边游玩推荐</a>
     </div>
   </section>
 
