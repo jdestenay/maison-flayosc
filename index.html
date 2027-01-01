@@ -72,6 +72,8 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 
 .bouton { display: inline-block; padding: .85rem 1.5rem; border-radius: .5rem; background: var(--bassin); color: var(--terre-fonce); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s; }
 .bouton:hover { background: var(--bassin-vif); }
+.bouton.clair { background: rgba(47,39,73,.6); color: var(--blanc); box-shadow: inset 0 0 0 2px rgba(255,255,255,.7); }
+.bouton.clair:hover { background: var(--terre); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
 
 /* Ouverture */
@@ -286,7 +288,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   <div class="large">
     <h1>Une maison sous les pins, entre mer et Verdon</h1>
     <p>Maison à louer à la semaine à Flayosc, dans le Var : 4 chambres pour 9 personnes, une grande piscine privée et un parc arboré et clos de 4 000 m², au calme.</p>
-    <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-fr-haut" data-goatcounter-title="Clic vers Airbnb (fr, haut de page)">Voir les disponibilités sur Airbnb</a>
+    <div class="actions">
+      <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-fr-haut" data-goatcounter-title="Clic vers Airbnb (fr, haut de page)">Voir les disponibilités sur Airbnb</a>
+      <a class="bouton clair" href="que-faire.html" data-goatcounter-click="region-fr-haut" data-goatcounter-title="Que faire dans la région (fr, haut de page)">Que faire dans la région</a>
+    </div>
   </div>
 </header>
 
@@ -449,6 +454,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
         <div><dt>La mer</dt><dd>45 min</dd></div>
         <div><dt>Lac de Sainte-Croix (Verdon)</dt><dd>1 h</dd></div>
       </dl>
+      <a class="bouton" style="margin-top:1.75rem" href="que-faire.html" data-goatcounter-click="region-fr-autour" data-goatcounter-title="Que faire dans la région (fr, autour)">Que faire dans la région</a>
       <div class="grille">
         <figure>
           <button class="photo" type="button"><img src="images/marche.jpg" srcset="images/marche-800.jpg 800w, images/marche.jpg 1800w" sizes="(min-width: 60rem) 36rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Marché sous les platanes à Flayosc"></button>
