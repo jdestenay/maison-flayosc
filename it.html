@@ -76,6 +76,19 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .langues a:hover { background: rgba(255,255,255,.12); }
 .langues a[aria-current] { color: var(--bassin); }
 
+/* Ouverture sur smartphone : photo dégagée, texte et boutons en dessous */
+@media (max-width: 40rem) {
+  .ouverture { display: block; min-height: 0; }
+  .ouverture > img { position: static; height: 46vh; height: 46svh; object-position: 50% 60%; }
+  .ouverture .large { padding-block: 1.4rem 1.5rem; }
+  .ouverture h1 { max-width: none; font-size: 1.85rem; text-shadow: none; }
+  .ouverture p { margin: .6rem 0 1.15rem; font-size: 1.0625rem; font-weight: 400; color: #e6e0f2; text-shadow: none; }
+  .ouverture .suite, .avis { display: none; }
+  .ouverture .actions { display: grid; gap: .7rem; }
+  .ouverture .actions .bouton { text-align: center; }
+  .ouverture .bouton.clair { padding-block: .7rem; background: none; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.55); font-size: 1rem; font-weight: 600; }
+}
+
 /* Repères */
 .reperes { background: var(--terre); color: var(--blanc); }
 .reperes ul { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding-block: 1.25rem; list-style: none; }
@@ -266,7 +279,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
   <img src="images/piscine-aperitif.jpg" srcset="images/piscine-aperitif-800.jpg 800w, images/piscine-aperitif.jpg 1800w" sizes="(max-width: 40rem) 200vw, 100vw" width="1800" height="811" fetchpriority="high" alt="Due bicchieri su un tavolo a bordo piscina, con dondolo e sdraio">
   <div class="large">
     <h1>Una casa sotto i pini, tra il mare e il Verdon</h1>
-    <p>Casa vacanze in affitto settimanale a Flayosc, nel Var: 4 camere per 9 persone, una grande piscina privata e un parco alberato, recintato e tranquillo di 4000 m².</p>
+    <p>Casa vacanze in affitto settimanale a Flayosc, nel Var: 4 camere per 9 persone, una grande piscina privata<span class="suite"> e un parco alberato, recintato e tranquillo di 4000 m²</span>.</p>
     <div class="actions">
       <a class="bouton" href="https://airbnb.com/h/villaflayoscpeylon" target="_blank" rel="noopener" data-goatcounter-click="airbnb-it-haut" data-goatcounter-title="Clic vers Airbnb (it, haut de page)">Vedi la disponibilità su Airbnb</a>
       <a class="bouton clair" href="que-faire-it.html" data-goatcounter-click="region-it-haut" data-goatcounter-title="Que faire dans la région (it, haut de page)">Cosa fare nei dintorni</a>
